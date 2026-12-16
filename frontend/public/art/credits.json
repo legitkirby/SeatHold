@@ -1,0 +1,706 @@
+{
+  "/art/football-1.jpg": {
+    "title": "Aris Litex.jpg",
+    "creator": "Alexdevil",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aris_Litex.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/football-2.jpg": {
+    "title": "Drible.jpg",
+    "creator": "Bakari Ben Inoi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Drible.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/football-3.jpg": {
+    "title": "FinalLPFapertura2014.jpg",
+    "creator": "123Hollic",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FinalLPFapertura2014.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/football-4.jpg": {
+    "title": "Complejo mosconi.JPG",
+    "creator": "Francho2805",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Complejo_mosconi.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/football-5.jpg": {
+    "title": "Billericay Town 3 Reading 1.jpg",
+    "creator": "James Nason",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Billericay_Town_3_Reading_1.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/football-6.jpg": {
+    "title": "Difensore bomber.jpg",
+    "creator": "Alex-bynight",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Difensore_bomber.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/football-7.jpg": {
+    "title": "Faridd.jpg",
+    "creator": "Andresbp9898",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Faridd.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/football-8.jpg": {
+    "title": "Ceres Negros FC at Panaad Stadium.jpg",
+    "creator": "Shawn7711",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ceres_Negros_FC_at_Panaad_Stadium.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/basketball-1.jpg": {
+    "title": "KOBE SANDERS dribbles under pressure against the Utah Jazz, November 17, 2026.jpg",
+    "creator": "Peter Zhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KOBE_SANDERS_dribbles_under_pressure_against_the_Utah_Jazz,_November_17,_2026.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/basketball-2.jpg": {
+    "title": "KEATON WAGLER reaches for the ball on a Utah Jazz drive, November 17, 2026.jpg",
+    "creator": "Peter Zhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KEATON_WAGLER_reaches_for_the_ball_on_a_Utah_Jazz_drive,_November_17,_2026.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/basketball-3.jpg": {
+    "title": "BRICE SENSABAUGH dives for a loose ball as MAX STRUS reaches in, November 17, 2026.jpg",
+    "creator": "Peter Zhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BRICE_SENSABAUGH_dives_for_a_loose_ball_as_MAX_STRUS_reaches_in,_November_17,_2026.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/basketball-4.jpg": {
+    "title": "ACE BAILEY defends an LA Clippers drive, November 17, 2026.jpg",
+    "creator": "Peter Zhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ACE_BAILEY_defends_an_LA_Clippers_drive,_November_17,_2026.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/basketball-5.jpg": {
+    "title": "DARIUS GARLAND shields the ball at midcourt against the Utah Jazz, November 17, 2026.jpg",
+    "creator": "Peter Zhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DARIUS_GARLAND_shields_the_ball_at_midcourt_against_the_Utah_Jazz,_November_17,_2026.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/basketball-6.jpg": {
+    "title": "LA Clippers layup attempt against the Utah Jazz, November 2026.jpg",
+    "creator": "Peter Zhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LA_Clippers_layup_attempt_against_the_Utah_Jazz,_November_2026.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/tennis-1.jpg": {
+    "title": "Grand Slam women's singles champions 2009.jpg",
+    "creator": "Collage created by User:JMDP",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Slam_women%27s_singles_champions_2009.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/tennis-2.jpg": {
+    "title": "Wimbledon Court 18.jpg",
+    "creator": "Bonoahx",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Court_18.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/tennis-3.jpg": {
+    "title": "ATP Nice 2010 - 008.jpg",
+    "creator": "Axou",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ATP_Nice_2010_-_008.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/tennis-4.jpg": {
+    "title": "Cincinnati-Tennis-2015-ATP-WTA-98 (20232731523).jpg",
+    "creator": "Eleodor",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cincinnati-Tennis-2015-ATP-WTA-98_(20232731523).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/tennis-5.jpg": {
+    "title": "Denis Kudla (42870977345).jpg",
+    "creator": "Keith Allison from Hanover, MD, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Denis_Kudla_(42870977345).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/tennis-6.jpg": {
+    "title": "Alexander Zverev (28939395987).jpg",
+    "creator": "Keith Allison from Hanover, MD, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Zverev_(28939395987).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/motorsport-1.jpg": {
+    "title": "P1010463 (8061799750).jpg",
+    "creator": "Bill Ward from El Cerrito, CA, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P1010463_(8061799750).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/motorsport-2.jpg": {
+    "title": "P1010462 (8061796337).jpg",
+    "creator": "Bill Ward from El Cerrito, CA, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P1010462_(8061796337).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/motorsport-3.jpg": {
+    "title": "Formule 1 Solido miniature.png",
+    "creator": "Maominiature",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Formule_1_Solido_miniature.png",
+    "provider": "wikimedia-commons"
+  },
+  "/art/motorsport-4.jpg": {
+    "title": "ROTHMANS.jpg",
+    "creator": "VizelaInFrames",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ROTHMANS.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/motorsport-5.jpg": {
+    "title": "Four Sports Cars at COTA flkr 333.jpg",
+    "creator": "Gillfoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_Sports_Cars_at_COTA_flkr_333.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/motorsport-6.jpg": {
+    "title": "Gebhardt C91-Cosworth.jpg",
+    "creator": "In Vitrio",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gebhardt_C91-Cosworth.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/esports-1.jpg": {
+    "title": "EJqtG LXsAI5Tla.jpg",
+    "creator": "Coach Exor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:EJqtG_LXsAI5Tla.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/esports-2.jpg": {
+    "title": "DTM esports, EMS 2024, Essen (P1031995).jpg",
+    "creator": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:DTM_esports,_EMS_2024,_Essen_(P1031995).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/esports-3.jpg": {
+    "title": "Speed Winners 2019.jpg",
+    "creator": "RaMDQ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Speed_Winners_2019.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/esports-4.jpg": {
+    "title": "ZERØZONE ES EL CAMPEÓN DEL CIRCUITO TORMENTA 2022.jpg",
+    "creator": "InesMV",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ZER%C3%98ZONE_ES_EL_CAMPE%C3%93N_DEL_CIRCUITO_TORMENTA_2022.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/esports-5.jpg": {
+    "title": "U.S. Navy esports (1).jpg",
+    "creator": "Soulfire11",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:U.S._Navy_esports_(1).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/boxing-1.jpg": {
+    "title": "\"Counted Out\" LCCN2014704856.jpg",
+    "creator": "Bain News Service, publisher",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Counted_Out%22_LCCN2014704856.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/boxing-2.jpg": {
+    "title": "Aftab Ahmed Osama at Chess Boxing Organisation of INDIA.jpg",
+    "creator": "Azharmdu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aftab_Ahmed_Osama_at_Chess_Boxing_Organisation_of_INDIA.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/boxing-3.jpg": {
+    "title": "Abel Mikaelian.jpg",
+    "creator": "Sports2k",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abel_Mikaelian.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/boxing-4.jpg": {
+    "title": "1st ACB Soldiers pull no punches DVIDS197504.jpg",
+    "creator": "Staff Sgt. Nathan Hoskins",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:1st_ACB_Soldiers_pull_no_punches_DVIDS197504.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/volleyball-1.jpg": {
+    "title": "Bongchuyen.JPG",
+    "creator": "Lê Thuận Cường",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bongchuyen.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/volleyball-2.jpg": {
+    "title": "Aasasas.jpg",
+    "creator": "Pabcuna4",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aasasas.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/volleyball-3.jpg": {
+    "title": "Hung Phan.jpg",
+    "creator": "Giahungphann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hung_Phan.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/volleyball-4.jpg": {
+    "title": "A young people is playing volleyball in beach.jpg",
+    "creator": "Geoffreyrabbit",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_young_people_is_playing_volleyball_in_beach.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-1.jpg": {
+    "title": "Alice Cooper June 2014.jpg",
+    "creator": "Jax 0677",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alice_Cooper_June_2014.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-2.jpg": {
+    "title": "Alien Ant Farm 2014.jpg",
+    "creator": "Jax 0677",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alien_Ant_Farm_2014.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-3.jpg": {
+    "title": "500px photo (253659965).jpeg",
+    "creator": "Pedro Mora",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:500px_photo_(253659965).jpeg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-4.jpg": {
+    "title": "\"Тряпичные куклы\"-выступление на юбилейном концерте.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%A2%D1%80%D1%8F%D0%BF%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%BA%D1%83%D0%BA%D0%BB%D1%8B%22-%D0%B2%D1%8B%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D1%8E%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D0%BE%D0%BC_%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82%D0%B5.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-5.jpg": {
+    "title": "\"Тряпичные куклы\"-танец ансамбля.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%A2%D1%80%D1%8F%D0%BF%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%BA%D1%83%D0%BA%D0%BB%D1%8B%22-%D1%82%D0%B0%D0%BD%D0%B5%D1%86_%D0%B0%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8F.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-6.jpg": {
+    "title": "\"Тряпичные куклы\"-танец.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%A2%D1%80%D1%8F%D0%BF%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%BA%D1%83%D0%BA%D0%BB%D1%8B%22-%D1%82%D0%B0%D0%BD%D0%B5%D1%86.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-7.jpg": {
+    "title": "\"Тряпичные куклы\"-танец ансамбля \"Дымка\".jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%A2%D1%80%D1%8F%D0%BF%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%BA%D1%83%D0%BA%D0%BB%D1%8B%22-%D1%82%D0%B0%D0%BD%D0%B5%D1%86_%D0%B0%D0%BD%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D1%8F_%22%D0%94%D1%8B%D0%BC%D0%BA%D0%B0%22.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-8.jpg": {
+    "title": "\"Дымка\"- русский народный танец.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%94%D1%8B%D0%BC%D0%BA%D0%B0%22-_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%82%D0%B0%D0%BD%D0%B5%D1%86.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-9.jpg": {
+    "title": "\"Дымка\"-парная пляска.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%94%D1%8B%D0%BC%D0%BA%D0%B0%22-%D0%BF%D0%B0%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D1%8F%D1%81%D0%BA%D0%B0.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-10.jpg": {
+    "title": "\"Дымка\"-танец в косоворотках.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%94%D1%8B%D0%BC%D0%BA%D0%B0%22-%D1%82%D0%B0%D0%BD%D0%B5%D1%86_%D0%B2_%D0%BA%D0%BE%D1%81%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%B0%D1%85.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-11.jpg": {
+    "title": "\"Дымка\"- парни в косоворотках.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%94%D1%8B%D0%BC%D0%BA%D0%B0%22-_%D0%BF%D0%B0%D1%80%D0%BD%D0%B8_%D0%B2_%D0%BA%D0%BE%D1%81%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%B0%D1%85.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-12.jpg": {
+    "title": "\"Дымка\"-скоморохи в танце.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%94%D1%8B%D0%BC%D0%BA%D0%B0%22-%D1%81%D0%BA%D0%BE%D0%BC%D0%BE%D1%80%D0%BE%D1%85%D0%B8_%D0%B2_%D1%82%D0%B0%D0%BD%D1%86%D0%B5.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-13.jpg": {
+    "title": "\"Певчий край\"- концерт в Кирове.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%9F%D0%B5%D0%B2%D1%87%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9%22-_%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82_%D0%B2_%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D0%B5.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/concert-14.jpg": {
+    "title": "\"Певчий край\"- концерт.jpg",
+    "creator": "Новинская Г.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%22%D0%9F%D0%B5%D0%B2%D1%87%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9%22-_%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-1.jpg": {
+    "title": "Acl 2010 001.JPG",
+    "creator": "Hschade88",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Acl_2010_001.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-2.jpg": {
+    "title": "Acl 2010 002.JPG",
+    "creator": "Hschade88",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Acl_2010_002.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-3.jpg": {
+    "title": "2018第四屆爵士大樂團嘉年華 爵士春響.jpg",
+    "creator": "爵士大樂團 嘉年華",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018%E7%AC%AC%E5%9B%9B%E5%B1%86%E7%88%B5%E5%A3%AB%E5%A4%A7%E6%A8%82%E5%9C%98%E5%98%89%E5%B9%B4%E8%8F%AF_%E7%88%B5%E5%A3%AB%E6%98%A5%E9%9F%BF.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-4.jpg": {
+    "title": "201205 Vienna 182.jpg",
+    "creator": "Lebmusic",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:201205_Vienna_182.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-5.jpg": {
+    "title": "20231005 aftershock senses fail.jpg",
+    "creator": "Wünderbrot",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20231005_aftershock_senses_fail.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-6.jpg": {
+    "title": "20231005 don broco.jpg",
+    "creator": "Wünderbrot",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20231005_don_broco.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-7.jpg": {
+    "title": "20231005 senses fail.jpg",
+    "creator": "Wünderbrot",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20231005_senses_fail.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/festival-8.jpg": {
+    "title": "20231005 static dress.jpg",
+    "creator": "Wünderbrot",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20231005_static_dress.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-1.jpg": {
+    "title": "Comedia musical.JPG",
+    "creator": "DanielaSalinas92",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Comedia_musical.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-2.jpg": {
+    "title": "Albert I (musical).jpg",
+    "creator": "Historalia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_I_(musical).jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-3.jpg": {
+    "title": "B R Kreeps KREEPY HOLLOW.jpg",
+    "creator": "Terrystacy33",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:B_R_Kreeps_KREEPY_HOLLOW.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-4.jpg": {
+    "title": "Delia Scala e Renato Rascel ne Il giorno della tartaruga - 1965.jpg",
+    "creator": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Delia_Scala_e_Renato_Rascel_ne_Il_giorno_della_tartaruga_-_1965.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-5.jpg": {
+    "title": "Bedford Hills Cabaret.jpg",
+    "creator": "Charlesleephotos",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bedford_Hills_Cabaret.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-6.jpg": {
+    "title": "Großer Ball im Nachtclub - Divertissementchen 2025.jpg",
+    "creator": "Stefanie Althoff",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Ball_im_Nachtclub_-_Divertissementchen_2025.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-7.jpg": {
+    "title": "Empörung über den Prinzen Karneval in einer Kölner Wohnung der 20er Jahre - Divertissementchen 2025.jpg",
+    "creator": "Stefanie Althoff",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Emp%C3%B6rung_%C3%BCber_den_Prinzen_Karneval_in_einer_K%C3%B6lner_Wohnung_der_20er_Jahre_-_Divertissementchen_2025.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/theatre-8.jpg": {
+    "title": "Curtain call of 38·28·18 2025.jpg",
+    "creator": "Tombus20032000",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Curtain_call_of_38%C2%B728%C2%B718_2025.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/comedy-1.jpg": {
+    "title": "Aakash Mehta.jpg",
+    "creator": "Rupinimd",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aakash_Mehta.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/comedy-2.jpg": {
+    "title": "La Troupe Swiss Comedy Club 2016.jpg",
+    "creator": "swisscomedyproductions®",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Troupe_Swiss_Comedy_Club_2016.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/comedy-3.jpg": {
+    "title": "'Comedy and the Classroom'- Brunel University Panel.jpg",
+    "creator": "Skiz-34",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%27Comedy_and_the_Classroom%27-_Brunel_University_Panel.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/comedy-4.jpg": {
+    "title": "Imah's Day Off 1.jpg",
+    "creator": "Dubaicomedycom",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Imah%27s_Day_Off_1.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/comedy-5.jpg": {
+    "title": "Derek Sheen.jpg",
+    "creator": "Photo Robbins",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Derek_Sheen.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/comedy-6.jpg": {
+    "title": "Before the standup , Karsten Torebjer in Solna.jpg",
+    "creator": "IngimarE",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Before_the_standup_,_Karsten_Torebjer_in_Solna.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/comedy-7.jpg": {
+    "title": "047A8522.jpg",
+    "creator": "Wissamkamal",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:047A8522.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/live-1.jpg": {
+    "title": "Acrobat.jpg",
+    "creator": "The original uploader was Magisphoto at English Wikipedia.",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Acrobat.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/live-2.jpg": {
+    "title": "Akrobaatti IMG 7723 C.JPG",
+    "creator": "Anneli Salo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akrobaatti_IMG_7723_C.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/live-3.jpg": {
+    "title": "101 Russisch Ukrainisches Duo DUO GRIGOROV Kuer am Luftring.jpg",
+    "creator": "Usien",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:101_Russisch_Ukrainisches_Duo_DUO_GRIGOROV_Kuer_am_Luftring.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/live-4.jpg": {
+    "title": "104 CATWALL ACROBATS aus Canada Trampolinartisten.JPG",
+    "creator": "Usien",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:104_CATWALL_ACROBATS_aus_Canada_Trampolinartisten.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/live-5.jpg": {
+    "title": "32. Ulica - Parada kuglarzy - widowisko finałowe - 20190707 2302 0321 DxO.jpg",
+    "creator": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:32._Ulica_-_Parada_kuglarzy_-_widowisko_fina%C5%82owe_-_20190707_2302_0321_DxO.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/live-6.jpg": {
+    "title": "32. Ulica - Parada kuglarzy - widowisko finałowe - 20190707 2304 0339 DxO.jpg",
+    "creator": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:32._Ulica_-_Parada_kuglarzy_-_widowisko_fina%C5%82owe_-_20190707_2304_0339_DxO.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/cultural-1.jpg": {
+    "title": "Corte liston 07oct10 ACC 02.JPG",
+    "creator": "TijuanaInnovadora",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corte_liston_07oct10_ACC_02.JPG",
+    "provider": "wikimedia-commons"
+  },
+  "/art/cultural-2.jpg": {
+    "title": "Cultural2012k.jpg",
+    "creator": "RegionalQueenslander",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cultural2012k.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/cultural-3.jpg": {
+    "title": "Cultural2012l.jpg",
+    "creator": "RegionalQueenslander",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cultural2012l.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/cultural-4.jpg": {
+    "title": "Cultural2013a.jpg",
+    "creator": "RegionalQueenslander",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cultural2013a.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/cultural-5.jpg": {
+    "title": "Cultural2013g.jpg",
+    "creator": "RegionalQueenslander",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cultural2013g.jpg",
+    "provider": "wikimedia-commons"
+  },
+  "/art/cultural-6.jpg": {
+    "title": "Cultural2013i.jpg",
+    "creator": "RegionalQueenslander",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cultural2013i.jpg",
+    "provider": "wikimedia-commons"
+  }
+}

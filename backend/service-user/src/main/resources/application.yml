@@ -1,0 +1,35 @@
+server:
+  port: 8071
+
+spring:
+  application:
+    name: service-user          # the name other services will use to find us
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+        ip: 127.0.0.1
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/seathold_user?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&characterEncoding=utf8
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${DB_USER:seathold}
+    password: ${DB_PASSWORD:seathold}
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+
+seathold:
+  jwt:
+    secret: seathold-demo-secret-key-must-be-at-least-32-chars
+    expire-minutes: 120
+  qwen:
+    # Set DASHSCOPE_API_KEY in the environment. Never put the provider key in Vue or source control.
+    api-key: ${DASHSCOPE_API_KEY:}
+    # Override for your Alibaba Cloud Model Studio region/workspace if needed.
+    base-url: ${QWEN_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}
+    model: ${QWEN_MODEL:qwen-plus}

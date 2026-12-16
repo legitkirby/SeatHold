@@ -1,0 +1,12 @@
+<script setup>
+import {ref,onMounted} from 'vue'
+import api from '../api'
+const alerts=ref([]),error=ref('')
+async function load(){try{alerts.value=await api.get('/api/users/me/alerts')}catch(e){error.value=e.message}}
+async function disable(id){try{await api.post(`/api/users/me/alerts/${id}/disable`);alerts.value=alerts.value.filter(a=>a.id!==id)}catch(e){error.value=e.message}}
+onMounted(load)
+</script>
+<template><main class="alert-page"><header><p class="kicker"><span class="dot"/> PERSONAL EVENT UPDATES</p><h1>Your alerts</h1><p>We’ll keep watch and let you know when your conditions are met.</p></header><p v-if="error" class="alert-error">{{error}}</p><div v-if="!alerts.length" class="alert-empty card"><h2>No alerts set</h2><p>Open an event and choose the seat or price conditions you want to track.</p><router-link to="/">Browse events →</router-link></div><article v-for="a in alerts" :key="a.id" class="alert-card card"><div><span class="eyebrow">EVENT ALERT</span><h2>{{a.name}}</h2><p><span v-if="a.availabilityBelow">Notify below {{a.availabilityBelow}} available seats</span><span v-if="a.availabilityBelow&&a.maxPrice"> · </span><span v-if="a.maxPrice">Notify at ¥{{Number(a.maxPrice).toFixed(2)}} or less</span></p></div><button @click="disable(a.id)">Turn off</button></article></main></template>
+<style scoped>
+.alert-page{width:min(900px,calc(100% - 40px));margin:64px auto 100px}.alert-page header{margin-bottom:30px}.alert-page h1{font:600 clamp(2.5rem,6vw,4rem)/1.05 var(--font-display);margin:8px 0}.alert-page header>p:last-child{color:var(--muted)}.alert-card{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 24px;margin:12px 0;background:linear-gradient(120deg,rgba(52,26,31,.88),rgba(22,9,12,.94));border-color:var(--glass-brd)}.eyebrow{font-size:.68rem;letter-spacing:.13em;color:var(--gold-soft);font-weight:800}.alert-card h2{font:600 1.35rem var(--font-display);margin:4px 0}.alert-card p,.alert-empty p{color:var(--muted);margin:0}.alert-card button{min-height:36px;padding:0 14px;border:1px solid var(--glass-brd);border-radius:99px;background:var(--glass);color:var(--ink-2);box-shadow:none;font-size:.82rem}.alert-empty{text-align:center;padding:38px}.alert-empty h2{font:600 1.5rem var(--font-display);margin:0 0 8px}.alert-empty a{display:inline-block;margin-top:12px;color:var(--link)}.alert-error{color:var(--danger)}
+</style>

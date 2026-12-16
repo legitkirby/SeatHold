@@ -1,0 +1,43 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: service-order
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+        ip: 127.0.0.1
+    openfeign:
+      client:
+        config:
+          default:
+            connect-timeout: 2000
+            read-timeout: 5000
+            sentinel:
+              eager: true
+              transport:
+                dashboard: localhost:8858
+                port: 8719
+  feign:
+    sentinel:
+      enabled: false
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/seathold_order?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&characterEncoding=utf8
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${DB_USER:seathold}
+    password: ${DB_PASSWORD:seathold}
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+
+seathold:
+  order:
+    hold-seconds: 180
+    max-seats-per-order: 4

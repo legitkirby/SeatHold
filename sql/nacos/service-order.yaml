@@ -1,0 +1,4 @@
+seathold:
+  order:
+    hold-seconds: 180
+    max-seats-per-order: 4

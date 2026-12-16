@@ -1,0 +1,53 @@
+server:
+  port: 7001
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+        ip: 127.0.0.1
+    gateway:
+      routes:
+        - id: assistant
+          uri: lb://service-user
+          predicates:
+            - Path=/api/assistant/**
+        - id: users
+          uri: lb://service-user
+          predicates:
+            - Path=/api/users/**
+        - id: events
+          uri: lb://service-event
+          predicates:
+            - Path=/api/events/**
+        - id: orders
+          uri: lb://service-order
+          predicates:
+            - Path=/api/orders/**
+        - id: waitlist
+          uri: lb://service-order
+          predicates:
+            - Path=/api/waitlist/**
+        - id: payments
+          uri: lb://service-payment
+          predicates:
+            - Path=/api/payments/**
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOriginPatterns:
+              - "http://localhost:5173"
+              - "http://localhost:8100"
+              - "http://localhost:*"
+              - "https://localhost"
+              - "capacitor://localhost"
+              - "ionic://localhost"
+            allowedMethods: "*"
+            allowedHeaders: "*"
+
+seathold:
+  jwt:
+    secret: seathold-demo-secret-key-must-be-at-least-32-chars
